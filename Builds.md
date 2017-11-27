@@ -1,6 +1,5 @@
 Source-to-Image (S2I):-
-
-Source-to-Image (S2I) is a tool for building reproducible, Docker-formatted container images.
+      Source-to-Image (S2I) is a tool for building reproducible, Docker-formatted container images.
 
 Pipeline:- 
 
